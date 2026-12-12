@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "PEDAL+ PERSONAL",
+    "slug": "pedal-plus-personal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "br.com.gabriel.pedalplus"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "br.com.gabriel.pedalplus"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "pedalplus",
+    "backgroundColor": "#0B0D0C",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "O PEDAL+ usa sua localização para registrar o trajeto da pedalada, inclusive com a tela bloqueada. Os dados ficam só no seu aparelho.",
+          "locationWhenInUsePermission": "O PEDAL+ usa sua localização para mostrar e registrar o trajeto da pedalada.",
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Usar biometria para proteger o PEDAL+."
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}
